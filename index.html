@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анкета</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg-orbs"></div>
+
+<header class="header">
+    <h1 class="logo">NEON FORM</h1>
+</header>
+
+<section class="container">
+
+    <div class="card">
+
+        <h2 class="card-title">Личная анкета</h2>
+
+        <form id="form">
+
+            <div class="field">
+                <input type="text" name="name" required>
+                <label>Имя</label>
+            </div>
+
+            <div class="field">
+                <input type="email" name="email" required>
+                <label>Email</label>
+            </div>
+
+            <div class="field">
+                <input type="text" name="phone" required>
+                <label>Телефон</label>
+            </div>
+
+            <div class="field">
+                <input type="text" name="city" required>
+                <label>Город</label>
+            </div>
+
+            <div class="field">
+                <textarea name="about" required></textarea>
+                <label>О себе</label>
+            </div>
+
+            <h3 class="sub">Социальные сети</h3>
+
+            <div class="field">
+                <input type="text" name="telegram">
+                <label>Telegram (@username)</label>
+            </div>
+
+            <div class="field">
+                <input type="text" name="vk">
+                <label>VK (ссылка)</label>
+            </div>
+
+            <div class="field">
+                <input type="text" name="instagram">
+                <label>Instagram</label>
+            </div>
+
+            <button type="submit" class="btn">Отправить</button>
+        </form>
+
+        <div id="result" class="result hidden"></div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+    <p>© 2025 NEON FORM — всё сделано с душой 🔥</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
